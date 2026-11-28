@@ -1,11 +1,19 @@
-# PLACEHOLDER CONTENT - replace these entries with your real projects.
+# Replace the placeholder entries below with your real projects.
 # Remove `placeholder: true` once an entry is real so the badge disappears.
-# `url` is optional.
-- title: Project name goes here
-  placeholder: true
-  summary: One or two sentences on the goal, your role, and the result. Numbers are great (reach, growth, engagement).
-  tags: [Social strategy, Campaign]
-  url:
+# `url` and `highlights` are optional.
+- title: "GitHub stacked PRs social launch"
+  summary: >-
+    Instead of leading with the usual blog and motion graphic, the launch used humor and
+    platform-native formats. It included a fake "Is Stacked PRs On GitHub Yet" X account,
+    an over-edited CapCut short, brainrot-style gameplay and an hour of beats to stack to.
+    Brand, Microsoft Developer and employee accounts filled feeds for the day, timed with a
+    pancake-emoji UI change that got developers posting about it.
+  highlights:
+    - About 7.2M estimated impressions across brand, employee, executive and developer posts.
+    - "3.68M impressions and 115.6K engagements on GitHub's brand accounts. Launch day was 7.3x a typical 2026 day."
+    - "The low-lift \"Yes\" quote post drove 61% of impressions, and the CapCut edit earned 5.6K Instagram shares."
+  tags: [Product launch, Organic social, Short-form video, Employee advocacy]
+  url: https://x.com/github/status/2082865587227590712
 
 - title: Another project
   placeholder: true

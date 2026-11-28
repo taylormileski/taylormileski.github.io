@@ -8,6 +8,18 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/press-start-2p-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <script>
+    /* Scale the 600px device to fit narrow screens without changing its proportions. */
+    (function () {
+      var root = document.documentElement;
+      function fit() {
+        var room = (root.clientWidth || window.innerWidth) - 24;
+        root.style.setProperty("--fit-w", Math.min(1, Math.floor(room / 600 * 1000) / 1000));
+      }
+      fit();
+      window.addEventListener("resize", fit);
+    })();
+  </script>
   {% feed_meta %}
   {% seo %}
 </head>

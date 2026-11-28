@@ -12,6 +12,11 @@ description: Selected projects by Taylor Mileski.
   </h2>
   {% if project.placeholder %}<p class="badge" role="note">&#9998; Placeholder &ndash; edit me</p>{% endif %}
   <p>{{ project.summary }}</p>
+  {% if project.highlights %}
+  <ul class="list">
+    {% for point in project.highlights %}<li>{{ point }}</li>{% endfor %}
+  </ul>
+  {% endif %}
   {% if project.tags %}
   <ul class="tags" aria-label="Tags">
     {% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}
