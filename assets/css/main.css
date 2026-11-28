@@ -674,29 +674,40 @@ body {
 
 /* ---------- Pet care ---------- */
 
+.lcd__screen:has(> .pet-care) {
+  display: grid;
+  height: auto;
+  min-height: var(--screen-h);
+  padding: 8px;
+}
+
 .pet-care {
+  display: grid;
+  grid-template-rows: auto minmax(44px, 1fr) auto;
+  gap: 4px;
   text-align: center;
 }
 
 .pet-care__room {
-  display: grid;
   position: relative;
-  place-items: end center;
-  margin: 4px auto;
-  width: min(100%, 172px);
-  height: 54px;
   border-bottom: 3px dotted var(--lcd-2);
 }
 
 .pet-care__pet {
-  width: 56px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: 100%;
+  max-height: 112px;
+  aspect-ratio: 16 / 14;
+  transform: translateX(-50%);
 }
 
 .pet-care__prop {
   display: none;
   position: absolute;
-  left: calc(50% + 24px);
-  bottom: 12px;
+  left: 100%;
+  bottom: 20%;
 }
 
 .pet-care[data-reaction] .pet-care__prop {

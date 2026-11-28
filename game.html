@@ -8,10 +8,12 @@ description: Visit Taylor's pixel pet for a meal, a treat, or a little playtime.
 <section class="pet-care" aria-labelledby="care-title">
   <h1 class="page__title" id="care-title">Pet care</h1>
   <div class="pet-care__room">
-    <div class="pet-care__pet">{% include pet.html %}</div>
-    <span class="pet-care__prop" aria-hidden="true">
-      <svg><use href="#i-meal"/></svg>
-    </span>
+    <div class="pet-care__pet">
+      {% include pet.html %}
+      <span class="pet-care__prop" aria-hidden="true">
+        <svg><use href="#i-meal"/></svg>
+      </span>
+    </div>
   </div>
   <noscript>Turn on JavaScript to feed and play with Taylor's pet.</noscript>
   <div class="pet-care__panel" hidden>

@@ -20,7 +20,7 @@
 - id: game
   label: Game
   url: /game/
-  icon: heart
+  icon: gamepad
 - id: contact
   label: Contact
   url: /contact/
