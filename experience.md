@@ -5,7 +5,7 @@ permalink: /experience/
 screen: experience
 description: Work experience and resume for Taylor Mileski, social strategy professional.
 ---
-<p class="lead">From the Kids' Choice Awards to GitHub Universe, I've helped audiences follow live events and discover new shows and products.</p>
+<p class="lead">From product and show launches to live events, I've helped brands build community and create scroll-stopping social-first content that works.</p>
 
 <ol class="timeline">
 {% for job in site.data.experience %}
