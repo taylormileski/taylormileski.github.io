@@ -70,7 +70,7 @@ summary,
 input[type="button"],
 input[type="submit"],
 select {
-  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
+  cursor: url("../img/pixel-pointer.svg") 9 1, pointer;
 }
 
 .visually-hidden {
@@ -244,7 +244,7 @@ select {
   border: 0;
   background: none;
   color: var(--lcd-3);
-  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
+  cursor: url("../img/pixel-pointer.svg") 9 1, pointer;
 }
 
 /* Larger invisible hit area for touch. */
@@ -776,7 +776,7 @@ select {
   background: var(--lcd-1);
   color: var(--lcd-3);
   font: bold 13px/1.2 var(--mono);
-  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
+  cursor: url("../img/pixel-pointer.svg") 9 1, pointer;
 }
 
 .pet-care__actions button:active {
