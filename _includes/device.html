@@ -1,0 +1,45 @@
+{%- comment -%}
+  The Tamagotchi-style device. Wraps every page: `content` is shown on the LCD
+  and the five buttons are ordinary links to the five section pages.
+{%- endcomment -%}
+{%- assign current = page.screen | default: "" -%}
+<div class="device">
+  <div class="shell">
+    <div class="shell__decals" aria-hidden="true">
+      <span class="shell__heart shell__heart--one">♥</span>
+      <span class="shell__heart shell__heart--two">♥</span>
+      <span class="shell__heart shell__heart--three">♥</span>
+      <span class="shell__heart shell__heart--four">♥</span>
+      <span class="shell__heart shell__heart--five">♥</span>
+      <span class="shell__heart shell__heart--six">♥</span>
+      <span class="shell__heart shell__heart--seven">♥</span>
+    </div>
+    <a class="brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+      <span class="brand__text">Taylorgotchi</span>
+      <span class="visually-hidden">- home</span>
+    </a>
+
+    <div class="bezel">
+      <div class="lcd">
+        <div class="lcd__icons" aria-hidden="true">
+          {%- for item in site.data.nav %}
+          <svg class="lcd__icon{% if item.id == current %} is-on{% endif %}"><use href="#i-{{ item.icon }}"/></svg>
+          {%- endfor %}
+        </div>
+        <main id="screen" class="lcd__screen" tabindex="0">
+          {{ include.content }}
+        </main>
+      </div>
+    </div>
+
+    <nav class="buttons" aria-label="Sections">
+      {%- for item in site.data.nav %}
+      <a class="btn" href="{{ item.url | relative_url }}"{% if item.id == current %} aria-current="page"{% endif %}>
+        <span class="btn__cap"><svg class="btn__icon" aria-hidden="true" focusable="false"><use href="#i-{{ item.icon }}"/></svg></span>
+        <span class="btn__label">{{ item.label }}</span>
+      </a>
+      {%- endfor %}
+    </nav>
+    <p class="hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> flip screens</p>
+  </div>
+</div>

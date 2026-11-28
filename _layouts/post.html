@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="page post">
+  <p class="back"><a href="{{ '/diary/' | relative_url }}">&larr; Back to diary</a></p>
+  <header class="page__head">
+    <h1 class="page__title">{{ page.title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  </header>
+
+  {% if page.placeholder %}
+  <p class="badge" role="note">&#9998; Placeholder entry &ndash; replace or delete me</p>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if page.previous or page.next %}
+  <nav class="pager" aria-label="More diary entries">
+    {% if page.previous %}<a class="pager__prev" href="{{ page.previous.url | relative_url }}" rel="prev"><span aria-hidden="true">&larr;</span> {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="pager__next" href="{{ page.next.url | relative_url }}" rel="next">{{ page.next.title }} <span aria-hidden="true">&rarr;</span></a>{% endif %}
+  </nav>
+  {% endif %}
+</article>

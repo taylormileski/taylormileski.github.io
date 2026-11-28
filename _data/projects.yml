@@ -1,0 +1,20 @@
+# PLACEHOLDER CONTENT - replace these entries with your real projects.
+# Remove `placeholder: true` once an entry is real so the badge disappears.
+# `url` is optional.
+- title: Project name goes here
+  placeholder: true
+  summary: One or two sentences on the goal, your role, and the result. Numbers are great (reach, growth, engagement).
+  tags: [Social strategy, Campaign]
+  url:
+
+- title: Another project
+  placeholder: true
+  summary: Describe the challenge, what you led, and what changed because of it.
+  tags: [Organic, Paid]
+  url:
+
+- title: One more project
+  placeholder: true
+  summary: Audience growth, a launch, a content series, a global rollout - whatever you are proudest of.
+  tags: [Audience growth]
+  url:
