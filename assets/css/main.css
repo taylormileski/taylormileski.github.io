@@ -24,10 +24,10 @@
   --lcd-2: #737b6d;
   --lcd-3: #30372e;
 
-  --btn: #f04e9b;
-  --btn-edge: #b72b70;
-  --btn-on: #ffabd0;
-  --btn-on-edge: #cc6495;
+  --btn: #d9ccf7;
+  --btn-edge: #9e8bd1;
+  --btn-on: #c8b7ef;
+  --btn-on-edge: #8e78c3;
 
   --pixel: "Press Start 2P", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -795,6 +795,13 @@ select {
   max-width: 300px;
   margin: 26px auto 0;
 }
+
+.btn:nth-child(1) { --btn: #d9ccf7; --btn-edge: #9e8bd1; --btn-on: #c8b7ef; --btn-on-edge: #8e78c3; }
+.btn:nth-child(2) { --btn: #f7c6de; --btn-edge: #d991b5; --btn-on: #f1afd0; --btn-on-edge: #c878a0; }
+.btn:nth-child(3) { --btn: #cbe6fb; --btn-edge: #83b5d5; --btn-on: #b5daf5; --btn-on-edge: #6e9fc0; }
+.btn:nth-child(4) { --btn: #ffe9a0; --btn-edge: #d0b353; --btn-on: #ffdf79; --btn-on-edge: #b99636; }
+.btn:nth-child(5) { --btn: #cdf0e0; --btn-edge: #87bda4; --btn-on: #b6e6ce; --btn-on-edge: #70a98c; }
+.btn:nth-child(6) { --btn: #f5c8ef; --btn-edge: #c993c5; --btn-on: #eeb3e6; --btn-on-edge: #b97caf; }
 
 .btn {
   display: flex;
