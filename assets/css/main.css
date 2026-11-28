@@ -60,6 +60,17 @@ body {
     radial-gradient(ellipse at 92% 10%, #ffe1ec, transparent 52%),
     linear-gradient(152deg, var(--page-bg), #e1e9ff 38%, #f7deef 72%, #d7effa)
       var(--page-bg);
+  cursor: url("../img/pixel-cursor.svg") 1 1, auto;
+}
+
+a,
+button,
+[role="button"],
+summary,
+input[type="button"],
+input[type="submit"],
+select {
+  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
 }
 
 .visually-hidden {
@@ -134,22 +145,13 @@ body {
   pointer-events: none;
 }
 
-.shell__heart {
+/* Pastel sparkles scattered over the white shell. */
+.shell__decals::before {
+  content: "";
   position: absolute;
-  color: #ef4b98;
-  font: 700 78px/1 Arial, sans-serif;
-  font-size: 13cqw;
-  text-shadow: 1px 2px 0 rgba(180, 39, 105, 0.14);
-  transform: rotate(-12deg);
+  inset: 0;
+  background: url("../img/egg-sparkles.svg") 0 0 / 42cqw auto repeat;
 }
-
-.shell__heart--one { top: 10%; left: 14%; }
-.shell__heart--two { top: 8%; right: 15%; font-size: 17cqw; transform: rotate(12deg); }
-.shell__heart--three { top: 28%; left: 3%; font-size: 16cqw; transform: rotate(-18deg); }
-.shell__heart--four { top: 33%; right: 3%; font-size: 20cqw; transform: rotate(16deg); }
-.shell__heart--five { top: 53%; left: 4%; font-size: 12cqw; transform: rotate(10deg); }
-.shell__heart--six { top: 59%; right: 6%; font-size: 14cqw; transform: rotate(-8deg); }
-.shell__heart--seven { top: 70%; left: 9%; font-size: 11cqw; transform: rotate(14deg); }
 
 .brand:link,
 .brand:visited {
@@ -242,7 +244,7 @@ body {
   border: 0;
   background: none;
   color: var(--lcd-3);
-  cursor: pointer;
+  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
 }
 
 /* Larger invisible hit area for touch. */
@@ -774,7 +776,7 @@ body {
   background: var(--lcd-1);
   color: var(--lcd-3);
   font: bold 13px/1.2 var(--mono);
-  cursor: pointer;
+  cursor: url("../img/pixel-pointer.svg") 5 1, pointer;
 }
 
 .pet-care__actions button:active {

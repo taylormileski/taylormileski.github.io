@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280">
+  <defs>
+    <path id="sp" stroke-linejoin="round" d="M0-14Q2-3 14 0 2 3 0 14-2 3-14 0-2-3 0-14Z"/>
+  </defs>
+  <g stroke-width="1.2">
+    <use href="#sp" transform="translate(34 30) rotate(8)" fill="#ffe9a0" stroke="#e8cf86"/>
+    <use href="#sp" transform="translate(128 18) scale(.6)" fill="#cbe6fb" stroke="#a5c8e6"/>
+    <use href="#sp" transform="translate(196 52) scale(.85)" fill="#f9c6e0" stroke="#e3a5c6"/>
+    <use href="#sp" transform="translate(84 76) scale(.5)" fill="#d9ccf7" stroke="#b9a8e4"/>
+    <use href="#sp" transform="translate(162 104) scale(.65) rotate(12)" fill="#ffe9a0" stroke="#e8cf86"/>
+    <use href="#sp" transform="translate(22 118) scale(.75)" fill="#cdf0e0" stroke="#a6d8c3"/>
+    <use href="#sp" transform="translate(110 138) scale(1.05) rotate(-6)" fill="#d9ccf7" stroke="#b9a8e4"/>
+    <use href="#sp" transform="translate(212 168) scale(.55)" fill="#cbe6fb" stroke="#a5c8e6"/>
+    <use href="#sp" transform="translate(56 184) scale(.6)" fill="#f9c6e0" stroke="#e3a5c6"/>
+    <use href="#sp" transform="translate(158 206) scale(.9) rotate(10)" fill="#cdf0e0" stroke="#a6d8c3"/>
+    <use href="#sp" transform="translate(20 246) scale(.55)" fill="#ffe9a0" stroke="#e8cf86"/>
+    <use href="#sp" transform="translate(98 252) scale(.7)" fill="#cbe6fb" stroke="#a5c8e6"/>
+  </g>
+  <g fill="#f3bad8">
+    <circle cx="66" cy="44" r="2"/><circle cx="148" cy="62" r="1.6"/>
+    <circle cx="190" cy="132" r="2"/><circle cx="48" cy="150" r="1.6"/>
+    <circle cx="134" cy="176" r="2"/><circle cx="210" cy="240" r="1.8"/>
+    <circle cx="70" cy="226" r="1.6"/>
+  </g>
+</svg>
