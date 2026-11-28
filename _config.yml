@@ -1,0 +1,48 @@
+title: Taylor Mileski
+description: >-
+  Social strategy professional with 8 years of experience leading brand social
+  and developing global social strategies, integrated organic and paid
+  campaigns, and audience growth programs across technology and entertainment.
+url: "https://taylormileski.github.io"
+baseurl: ""
+
+author:
+  name: Taylor Mileski
+  email: taylormileski@gmail.com
+  linkedin: https://www.linkedin.com/in/taylormileski/
+
+lang: en
+markdown: kramdown
+permalink: /diary/:year/:month/:day/:title/
+timezone: America/New_York
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Used by jekyll-seo-tag
+twitter:
+  card: summary
+social:
+  name: Taylor Mileski
+  links:
+    - https://www.linkedin.com/in/taylormileski/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      screen: diary
+      sitemap: true
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - node_modules
+  - vendor
+  - .bundle

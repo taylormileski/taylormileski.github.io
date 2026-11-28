@@ -1,0 +1,17 @@
+# PLACEHOLDER CONTENT - replace these entries with your real experience,
+# newest first. Remove `placeholder: true` once an entry is real.
+- role: Your most recent job title
+  company: Company name
+  dates: YYYY - Present
+  placeholder: true
+  highlights:
+    - Describe a result you drove, with a number if you can.
+    - Describe a team, channel, or program you led.
+
+- role: Previous job title
+  company: Company name
+  dates: YYYY - YYYY
+  placeholder: true
+  highlights:
+    - Describe a campaign or strategy you are proud of.
+    - Describe how you grew an audience or improved performance.

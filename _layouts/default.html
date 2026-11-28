@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff9cc6">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/press-start-2p-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% feed_meta %}
+  {% seo %}
+</head>
+<body class="screen-{{ page.screen | default: 'none' }}">
+  <a class="skip-link" href="#screen">Skip to content</a>
+  {% include icons.html %}
+  {% include device.html content=content %}
+  <script src="{{ '/assets/js/tama.js' | relative_url }}" defer></script>
+</body>
+</html>
