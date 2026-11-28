@@ -3,7 +3,7 @@ Personal portfolio and diary for Taylor Mileski, built with [Jekyll](https://jek
 
 | Button | Page | Source |
 | --- | --- | --- |
-| (brand / pet) | Home | `index.md` |
+| Home (or brand link) | `/` | `index.md` |
 | About | `/about/` | `about.md` |
 | Projects | `/projects/` | `projects.md` + `_data/projects.yml` |
 | Experience | `/experience/` | `experience.md` + `_data/experience.yml` |

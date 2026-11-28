@@ -1,6 +1,6 @@
 {%- comment -%}
   The Tamagotchi-style device. Wraps every page: `content` is shown on the LCD
-  and the five buttons are ordinary links to the five section pages.
+  and the buttons link to Home and the five sections.
 {%- endcomment -%}
 {%- assign current = page.screen | default: "" -%}
 <div class="device">
@@ -40,6 +40,5 @@
       </a>
       {%- endfor %}
     </nav>
-    <p class="hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> flip screens</p>
   </div>
 </div>

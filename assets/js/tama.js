@@ -3,12 +3,8 @@
 (function () {
   "use strict";
 
-  var buttons = Array.prototype.slice.call(document.querySelectorAll(".buttons .btn"));
-  var brand = document.querySelector(".brand");
-  if (!buttons.length || !brand) return;
-
-  // Home first, then the five sections in button order.
-  var stops = [brand].concat(buttons);
+  var stops = document.querySelectorAll(".buttons .btn");
+  if (!stops.length) return;
 
   function currentIndex() {
     for (var i = 0; i < stops.length; i++) {

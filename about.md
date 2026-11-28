@@ -7,7 +7,7 @@ description: About Taylor Mileski, a social strategy professional with 8 years o
 ---
 Social strategy professional with 8 years of experience leading brand social and developing global social strategies, integrated organic and paid campaigns, and audience growth programs across technology and entertainment.
 
-<h2 class="section-title">Pet stats</h2>
+<h2 class="section-title">taylor's stats</h2>
 <dl class="stats">
   <div class="stats__row"><dt>Experience</dt><dd>8 years</dd></div>
   <div class="stats__row"><dt>Specialty</dt><dd>Social strategy</dd></div>

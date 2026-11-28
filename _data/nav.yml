@@ -1,6 +1,10 @@
 # One entry per device button, in button order.
 # `id` is matched against a page's `screen:` front matter to mark it current.
 # `icon` is the id of a pixel icon defined in _includes/icons.html.
+- id: home
+  label: Home
+  url: /
+  icon: home
 - id: about
   label: About
   url: /about/
