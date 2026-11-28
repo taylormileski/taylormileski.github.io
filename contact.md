@@ -16,7 +16,7 @@ Want to chat about social strategy, a project, or a role? Send a message!
   </li>
   <li>
     <a class="link-btn" href="{{ site.author.linkedin }}" rel="me noopener" target="_blank">
-      <svg class="link-btn__icon" aria-hidden="true" focusable="false"><use href="#i-smile"/></svg>
+      <svg class="link-btn__icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>
       <span><span class="link-btn__label">LinkedIn <span class="visually-hidden">(opens in a new tab)</span></span><span class="link-btn__value">/in/taylormileski</span></span>
     </a>
   </li>
