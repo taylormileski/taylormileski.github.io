@@ -17,10 +17,10 @@
   label: Experience
   url: /experience/
   icon: case
-- id: diary
-  label: Diary
-  url: /diary/
-  icon: book
+- id: game
+  label: Game
+  url: /game/
+  icon: heart
 - id: contact
   label: Contact
   url: /contact/

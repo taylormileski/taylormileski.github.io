@@ -672,6 +672,104 @@ body {
   text-align: left;
 }
 
+/* ---------- Pet care ---------- */
+
+.pet-care {
+  text-align: center;
+}
+
+.pet-care__room {
+  display: grid;
+  position: relative;
+  place-items: end center;
+  margin: 4px auto;
+  width: min(100%, 172px);
+  height: 54px;
+  border-bottom: 3px dotted var(--lcd-2);
+}
+
+.pet-care__pet {
+  width: 56px;
+}
+
+.pet-care__prop {
+  display: none;
+  position: absolute;
+  left: calc(50% + 24px);
+  bottom: 12px;
+}
+
+.pet-care[data-reaction] .pet-care__prop {
+  display: block;
+}
+
+.pet-care__prop svg,
+.pet-care__actions svg {
+  width: 18px;
+  height: 18px;
+}
+
+.pet-care__stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 2px 8px;
+}
+
+.pet-care__stat {
+  display: grid;
+  gap: 2px;
+  font: bold 12px/1.2 var(--mono);
+}
+
+.pet-care__hearts {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+}
+
+.pet-care__hearts svg {
+  width: 12px;
+  height: 12px;
+  color: var(--lcd-0);
+  stroke: var(--lcd-3);
+  stroke-width: 0.6px;
+  overflow: visible;
+}
+
+.pet-care__hearts .filled {
+  color: var(--lcd-3);
+}
+
+.lcd__screen .pet-care__message {
+  margin: 8px 0;
+  font: 14px/1.3 var(--mono);
+}
+
+.pet-care__actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.pet-care__actions button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 3px;
+  border: 2px solid currentColor;
+  box-shadow: 0 2px var(--lcd-3);
+  background: var(--lcd-1);
+  color: var(--lcd-3);
+  font: bold 13px/1.2 var(--mono);
+  cursor: pointer;
+}
+
+.pet-care__actions button:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
 /* ---------- Buttons ---------- */
 
 .buttons {
@@ -853,6 +951,14 @@ body {
 /* ---------- Motion (only when the visitor hasn't asked for less) ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
+  .pet-care[data-reaction] .pet-care__prop {
+    animation: snack-bounce 0.4s steps(4) 3;
+  }
+
+  .pet-care[data-reaction] .pet__body {
+    animation-duration: 0.25s;
+  }
+
   .pet__body {
     animation: hop 1.2s step-end infinite;
   }
@@ -879,6 +985,10 @@ body {
 @keyframes hop {
   0%   { transform: translateY(0); }
   50%  { transform: translateY(-1px); }
+}
+
+@keyframes snack-bounce {
+  50% { transform: translate(3px, -7px); }
 }
 
 @keyframes blink {

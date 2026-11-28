@@ -118,6 +118,10 @@
   var brand = document.querySelector(".brand");
   if (brand) bindPress(brand, 0);
 
+  document.querySelectorAll(".pet-care [data-care]").forEach(function (button, index) {
+    button.addEventListener("click", function () { chirp(index); });
+  });
+
   // Back/forward cache can restore a page that was mid-navigation.
   window.addEventListener("pageshow", function () {
     leaving = false;

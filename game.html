@@ -1,0 +1,37 @@
+---
+layout: default
+title: Pet care
+permalink: /game/
+screen: game
+description: Visit Taylor's pixel pet for a meal, a treat, or a little playtime.
+---
+<section class="pet-care" aria-labelledby="care-title">
+  <h1 class="page__title" id="care-title">Pet care</h1>
+  <div class="pet-care__room">
+    <div class="pet-care__pet">{% include pet.html %}</div>
+    <span class="pet-care__prop" aria-hidden="true">
+      <svg><use href="#i-meal"/></svg>
+    </span>
+  </div>
+  <noscript>Turn on JavaScript to feed and play with Taylor's pet.</noscript>
+  <div class="pet-care__panel" hidden>
+    <div class="pet-care__stats">
+      {% assign stats = "Fullness,Happiness" | split: "," %}
+      {% for stat in stats %}
+      <div class="pet-care__stat" role="meter" aria-label="{{ stat }}" aria-valuemin="0" aria-valuemax="4" data-stat="{{ stat | downcase }}">
+        <span>{{ stat }}</span>
+        <span class="pet-care__hearts" aria-hidden="true">
+          {% for heart in (1..4) %}<svg><use href="#i-heart"/></svg>{% endfor %}
+        </span>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="pet-care__message" role="status" aria-atomic="true"></p>
+    <div class="pet-care__actions" role="group" aria-label="Care for Taylor's pet">
+      <button type="button" data-care="meal"><svg aria-hidden="true"><use href="#i-meal"/></svg>Meal</button>
+      <button type="button" data-care="treat"><svg aria-hidden="true"><use href="#i-treat"/></svg>Treat</button>
+      <button type="button" data-care="play" aria-label="Play with yarn"><svg aria-hidden="true"><use href="#i-play"/></svg>Play</button>
+    </div>
+  </div>
+</section>
+<script src="{{ '/assets/js/pet-care.js' | relative_url }}" defer></script>

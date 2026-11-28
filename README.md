@@ -7,10 +7,12 @@ Personal portfolio and diary for Taylor Mileski, built with [Jekyll](https://jek
 | About | `/about/` | `about.md` |
 | Projects | `/projects/` | `projects.md` + `_data/projects.yml` |
 | Experience | `/experience/` | `experience.md` + `_data/experience.yml` |
-| Diary | `/diary/` | `diary.md` + `_posts/` |
+| Game | `/game/` | `game.html` + `assets/js/pet-care.js` |
 | Contact | `/contact/` | `contact.md` |
 
-Everything works without JavaScript. A tiny script (`assets/js/tama.js`) only adds ← / → arrow-key navigation and the retro button sound effects. The sounds are generated in the browser with the Web Audio API (no audio files), and a speaker icon on the LCD turns them on or off (the choice is remembered in the visitor's browser).
+The portfolio and navigation work without JavaScript. `assets/js/tama.js` adds ← / → arrow-key navigation and retro button sounds. The sounds are generated in the browser with the Web Audio API (no audio files), and a speaker icon on the LCD turns them on or off (the choice is remembered in the visitor's browser).
+
+The Game button opens the pet-care screen. Meals fill two fullness hearts; treats add one fullness and one happiness heart; playing with a ball of yarn adds one happiness heart. Each meter holds four hearts and loses one per hour, including time away. The game uses JavaScript and saves in each visitor's browser, not in a shared account.
 
 ## Editing content
 
@@ -27,7 +29,7 @@ Everything works without JavaScript. A tiny script (`assets/js/tama.js`) only ad
   Your entry in Markdown.
   ```
 
-  Entries appear newest-first on the Diary screen, and in the RSS feed at `/feed.xml`.
+  The diary remains available at `/diary/` and in the RSS feed at `/feed.xml`, but no longer occupies a device button.
 - **Placeholders** – the sample projects and diary entry carry a "Placeholder" badge. Remove `placeholder: true` (or the entry) when you replace them.
 - **Buttons** – `_data/nav.yml` controls the button labels, links, and icons (icons live in `_includes/icons.html`).
 
