@@ -10,7 +10,7 @@ Personal portfolio and diary for Taylor Mileski, built with [Jekyll](https://jek
 | Diary | `/diary/` | `diary.md` + `_posts/` |
 | Contact | `/contact/` | `contact.md` |
 
-Everything works without JavaScript. A tiny script (`assets/js/tama.js`) only adds ← / → arrow-key navigation.
+Everything works without JavaScript. A tiny script (`assets/js/tama.js`) only adds ← / → arrow-key navigation and the retro button sound effects. The sounds are generated in the browser with the Web Audio API (no audio files), and a speaker icon on the LCD turns them on or off (the choice is remembered in the visitor's browser).
 
 ## Editing content
 
@@ -28,7 +28,7 @@ Everything works without JavaScript. A tiny script (`assets/js/tama.js`) only ad
   ```
 
   Entries appear newest-first on the Diary screen, and in the RSS feed at `/feed.xml`.
-- **Placeholders** – the sample projects, experience, and diary entry carry a "Placeholder" badge. Remove `placeholder: true` (or the entry) when you replace them.
+- **Placeholders** – the sample projects and diary entry carry a "Placeholder" badge. Remove `placeholder: true` (or the entry) when you replace them.
 - **Buttons** – `_data/nav.yml` controls the button labels, links, and icons (icons live in `_includes/icons.html`).
 
 ## Run locally

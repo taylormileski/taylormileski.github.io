@@ -232,6 +232,45 @@ body {
   opacity: 1;
 }
 
+/* Sound toggle: a speaker icon at the end of the LCD status row. */
+.lcd__sound {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--lcd-3);
+  cursor: pointer;
+}
+
+/* Larger invisible hit area for touch. */
+.lcd__sound::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.lcd__sound .lcd__icon {
+  color: var(--lcd-3);
+  opacity: 0.9;
+}
+
+.lcd__sound .lcd__icon--off,
+.lcd__sound[aria-pressed="false"] .lcd__icon--on {
+  display: none;
+}
+
+.lcd__sound[aria-pressed="false"] .lcd__icon--off {
+  display: block;
+  opacity: 0.55;
+}
+
+.lcd__sound:focus-visible {
+  outline: 3px solid var(--lcd-3);
+  outline-offset: 3px;
+}
+
 .lcd__screen {
   height: var(--screen-h);
   overflow-y: auto;
@@ -641,11 +680,9 @@ body {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px 4px;
-  max-width: 340px;
+  max-width: 300px;
   margin: 26px auto 0;
 }
-
-.btn:first-child, .btn:nth-child(3) { transform: translateY(8px); }
 
 .btn {
   display: flex;
@@ -731,13 +768,24 @@ body {
 
 /* ---------- Responsive ---------- */
 
+@media (max-width: 599px) {
+  .shell {
+    /* Keep the last row above the narrowing base of the egg. */
+    padding-bottom: 104px;
+  }
+
+  .buttons {
+    max-width: 252px;
+  }
+}
+
 @media (max-width: 440px) {
   body {
     padding-top: 56px;
   }
 
   .shell {
-    padding-block: 19% 9%;
+    padding-block-start: 19%;
     padding-inline: max(10%, calc(50% - 175px));
   }
 
@@ -769,6 +817,13 @@ body {
   }
 }
 
+@media (max-width: 410px) {
+  .buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: min(200px, 62vw);
+  }
+}
+
 @media (max-width: 360px) {
   .shell {
     padding-inline: 8%;
@@ -781,8 +836,12 @@ body {
   @media (max-height: 850px) { .device { zoom: 0.86; } }
   @media (max-height: 800px) { .device { zoom: 0.8; } }
   @media (max-height: 750px) { .device { zoom: 0.74; } }
-  @media (max-height: 700px) { .device { zoom: 0.68; } }
-  @media (max-height: 650px) { .device { zoom: 0.61; } }
+  @media (max-height: 700px) {
+    body { padding-block: 20px; }
+    .device { zoom: 0.68; }
+    .buttons { max-width: 330px; }
+    .shell { padding-bottom: 84px; }
+  }
 }
 
 @media (max-width: 440px) {

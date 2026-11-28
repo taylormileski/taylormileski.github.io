@@ -15,6 +15,6 @@ screen: home
     <div class="ground" aria-hidden="true"></div>
   </div>
   <h1 class="home__name">Taylor Mileski</h1>
-  <p class="home__role">Social strategy professional</p>
+  <p class="home__role"><strong>Social Strategy Lead</strong></p>
   <p class="home__bio">{{ site.description | strip | normalize_whitespace }}</p>
 </section>

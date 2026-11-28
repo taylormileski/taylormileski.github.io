@@ -21,9 +21,9 @@
 
     <div class="bezel">
       <div class="lcd">
-        <div class="lcd__icons" aria-hidden="true">
+        <div class="lcd__icons">
           {%- for item in site.data.nav %}
-          <svg class="lcd__icon{% if item.id == current %} is-on{% endif %}"><use href="#i-{{ item.icon }}"/></svg>
+          <svg class="lcd__icon{% if item.id == current %} is-on{% endif %}" aria-hidden="true" focusable="false"><use href="#i-{{ item.icon }}"/></svg>
           {%- endfor %}
         </div>
         <main id="screen" class="lcd__screen" tabindex="0">

@@ -1,17 +1,33 @@
-# PLACEHOLDER CONTENT - replace these entries with your real experience,
-# newest first. Remove `placeholder: true` once an entry is real.
-- role: Your most recent job title
-  company: Company name
-  dates: YYYY - Present
-  placeholder: true
+- role: Lead Social Media Strategist
+  company: GitHub / Microsoft
+  dates: March 2024 - Present
   highlights:
-    - Describe a result you drove, with a number if you can.
-    - Describe a team, channel, or program you led.
+    - Set GitHub's annual global social strategy, including organic and paid campaigns for Copilot releases and live coverage of GitHub Universe.
+    - "Grew GitHub's audiences on TikTok (+2,460%), Instagram (+249%), LinkedIn (+181%), YouTube (+119%), and X (+20%)."
+    - Lead social crisis response and advise executive leadership on how and when to respond.
 
-- role: Previous job title
-  company: Company name
-  dates: YYYY - YYYY
-  placeholder: true
+- role: Social Media Specialist
+  company: GitHub / Microsoft
+  dates: March 2022 - March 2024
   highlights:
-    - Describe a campaign or strategy you are proud of.
-    - Describe how you grew an audience or improved performance.
+    - Introduced short-form video formats and refined GitHub's publishing calendar.
+    - Used monthly performance reports to recommend changes to content and channel strategy.
+
+- role: Senior Social Media Coordinator
+  company: Nickelodeon
+  dates: September 2021 - February 2022
+  highlights:
+    - Planned campaigns across platforms for Nickelodeon shows and used quarterly engagement data to shape future campaigns.
+
+- role: Social Media Coordinator
+  company: Nickelodeon
+  dates: June 2019 - September 2021
+  highlights:
+    - Planned real-time social coverage for live events, including the Kids' Choice Awards.
+    - Refined copy and publishing times to improve engagement across platforms.
+
+- role: Social Media Intern
+  company: Nickelodeon
+  dates: June 2018 - August 2018
+  highlights:
+    - Created social content for children's shows and presented a launch strategy for Nickelodeon's direct-to-consumer store to executives.
