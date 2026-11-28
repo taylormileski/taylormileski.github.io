@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280">
+  <defs>
+    <path id="star" stroke-linejoin="round" d="M-2-16Q0-20 2-16L6-7 16-6Q20-5 17-2L10 5 12 15Q13 19 9 17L0 12-9 17Q-13 19-12 15L-10 5-17-2Q-20-5-16-6L-6-7Z"/>
+    <path id="glow" fill="white" d="M0-6Q1-1 5 0 1 1 0 6-1 1-5 0-1-1 0-6Z"/>
+    <path id="puff" d="M-23 6c-5-5-1-12 6-12 2-11 17-13 22-4 7-5 18-1 18 7 11 0 13 13 2 14h-41q-6 0-7-5Z"/>
+  </defs>
+  <g transform="translate(53 45) rotate(-13)">
+    <use href="#star" fill="#fff1b6" stroke="#d7b889" stroke-width="1.3"/>
+    <path d="m-3-7 3-6" fill="none" stroke="#fffdf3" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <use href="#star" transform="translate(82 61) rotate(18) scale(.43)" fill="#f9bad9" stroke="#d999bb"/>
+  <g transform="translate(258 132) rotate(-15)" fill="none" stroke-linecap="round">
+    <path d="M7 3q28 11 58-6" stroke="#fff8fb" stroke-width="3"/>
+    <path d="M6 8q28 11 51-1" stroke="#ebbde2" stroke-width="2"/>
+    <use href="#star" transform="rotate(7) scale(.76)" fill="#b9defa" stroke="#9dbad5" stroke-width="1.5"/>
+  </g>
+  <use href="#star" transform="translate(104 201) rotate(19) scale(.67)" fill="#f8c5de" stroke="#dba9c4" stroke-width="1.4"/>
+  <use href="#puff" transform="translate(215 38) scale(.69)" fill="#fffafb" stroke="#e9d8ee"/>
+  <use href="#puff" transform="translate(309 229) scale(.47)" fill="#fffdfb" stroke="#e8d8eb"/>
+  <use href="#glow" x="22" y="157"/>
+  <use href="#glow" x="144" y="96"/>
+  <use href="#glow" x="207" y="226"/>
+  <use href="#glow" x="320" y="63"/>
+  <g fill="white">
+    <circle cx="31" cy="150" r="1.7"/>
+    <circle cx="137" cy="104" r="1.5"/>
+    <circle cx="197" cy="232" r="2"/>
+  </g>
+</svg>

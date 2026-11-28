@@ -9,8 +9,7 @@
 }
 
 :root {
-  --page-bg: #fff3e2;
-  --page-dot: #ffd9e6;
+  --page-bg: #eddef8;
 
   --shell-1: #fffdf5;
   --shell-2: #dce8df;
@@ -57,8 +56,10 @@ body {
   color: var(--shell-ink);
   font-family: var(--mono);
   background:
-    radial-gradient(var(--page-dot) 3px, transparent 3.5px) 0 0 / 26px 26px,
-    var(--page-bg);
+    url("../img/sugarplum-sky.svg") 0 0 / clamp(240px, 30vw, 350px) auto repeat,
+    radial-gradient(ellipse at 92% 10%, #ffe1ec, transparent 52%),
+    linear-gradient(152deg, var(--page-bg), #e1e9ff 38%, #f7deef 72%, #d7effa)
+      var(--page-bg);
 }
 
 .visually-hidden {
