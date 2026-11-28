@@ -15,14 +15,26 @@
   tags: [Product launch, Organic social, Short-form video, Employee advocacy]
   url: https://x.com/github/status/2082865587227590712
 
-- title: Another project
-  placeholder: true
-  summary: Describe the challenge, what you led, and what changed because of it.
-  tags: [Organic, Paid]
-  url:
+- title: "GitHub Universe 2025 social campaign"
+  summary: >-
+    Built a social-first campaign with Design and Developer Relations, creating graphics and
+    short-form video designed to engage people beyond the event's primarily U.S.-based audience.
+    On YouTube, a hybrid mix of Shorts, VODs, community posts and keynote livestreams paired
+    Shorts for discovery with longer videos for deeper viewing.
+  highlights:
+    - "Social channels generated 16.4M impressions (+23% year over year) and 715K engagements (+32%)."
+    - "Video views grew 133% to 3.9M, with a 4.3% engagement rate."
+    - "YouTube average percentage viewed increased 208%, while shifting from all-day streams to keynotes and VODs."
+  tags: [Event campaign, Social strategy, Short-form video, YouTube]
+  url: https://www.youtube.com/watch?v=H3S8LCyOZQA
 
-- title: One more project
-  placeholder: true
-  summary: Audience growth, a launch, a content series, a global rollout - whatever you are proudest of.
-  tags: [Audience growth]
-  url:
+- title: "GitHub CD-ROM social campaign"
+  summary: >-
+    Turned the news around physical game media into a playful, cross-platform campaign:
+    GitHub offered to burn public repositories onto CD-ROM, pairing nostalgic humor with
+    a real offer to distribute 1,000 discs.
+  highlights:
+    - "Six social posts earned 6.65M impressions, 2.07M video views and 293.9K engagements."
+    - "The flagship X post reached 5.74M impressions, became GitHub's most-liked tweet and ranked third all-time in impressions and video views."
+  tags: [Cultural moment, Social campaign, Cross-platform, Video]
+  url: https://twitter.com/github/status/2072801888525840476
