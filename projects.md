@@ -11,10 +11,10 @@ description: Selected projects by Taylor Mileski.
     {% if project.url %}<a href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}
   </h2>
   {% if project.placeholder %}<p class="badge" role="note">&#9998; Placeholder &ndash; edit me</p>{% endif %}
-  <p>{{ project.summary }}</p>
+  {{ project.summary | markdownify }}
   {% if project.highlights %}
   <ul class="list">
-    {% for point in project.highlights %}<li>{{ point }}</li>{% endfor %}
+    {% for point in project.highlights %}<li>{{ point | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
   </ul>
   {% endif %}
   {% if project.tags %}
